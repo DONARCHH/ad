@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HAPPY NEW YEAR</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --wine: #6f243d;
+      --rose: #b97a8e;
+      --blush: #f7eef2;
+      --champagne: #fdfbfa;
+      --text-main: #3b2a30;
+      --text-soft: #6a4a55;
+      --shadow-luxury: 0 25px 60px rgba(0,0,0,0.06);
+      --glass-bg: rgba(255,255,255,0.15);
+    }
+
+    *{margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family:'Poppins', sans-serif;
+      background: linear-gradient(180deg, #fff7f5, #fefaf8);
+      color: var(--text-main);
+      line-height:1.9;
+      -webkit-font-smoothing: antialiased;
+      overflow-x:hidden;
+    }
+
+    section {padding:120px 10%; position:relative; z-index:1;}
+    h1,h2{font-family:'Playfair Display', serif; font-weight:600; color: var(--wine); letter-spacing:0.7px;}
+    h1{font-size:3.5rem; text-align:center; text-shadow:0 2px 10px rgba(111,36,61,0.3);}
+    h2{font-size:2.4rem; margin-bottom:30px;}
+    p{color:var(--text-soft); font-size:1rem; line-height:1.7; text-align:center;}
+
+    /* HERO */
+    .hero{min-height:90vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; background: linear-gradient(180deg,#fff0f2,#fff7f5);}
+    .hero h1{animation:float 4s ease-in-out infinite alternate; margin-bottom:20px;}
+    .hero p{max-width:600px; opacity:0; animation:fadeUp 1.5s forwards 0.5s;}
+    .hero span{display:block; margin-top:18px; font-style:italic; color:var(--rose); opacity:0; animation:fadeUp 1.5s forwards 0.9s;}
+
+    @keyframes float{0%{transform:translateY(0);}100%{transform:translateY(-10px);}}
+    @keyframes fadeUp{0%{opacity:0; transform:translateY(15px);}100%{opacity:1; transform:translateY(0);}}
+
+    /* ABOUT & TRAITS */
+    .about{max-width:900px; margin:auto; text-align:center;}
+    .traits{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:35px; margin-top:60px;}
+    .trait{background: var(--glass-bg); backdrop-filter: blur(12px); border-radius:25px; padding:35px; box-shadow:0 15px 40px rgba(0,0,0,0.08); font-size:1rem; color:var(--text-main); transform:translateY(20px); opacity:0; transition:all 0.5s ease;}
+    .trait:hover{transform:translateY(-8px) scale(1.02); box-shadow:0 25px 50px rgba(0,0,0,0.12);}
+    .trait.animate{opacity:1; transform:translateY(0);}
+
+    /* TIMELINE */
+    .timeline{max-width:850px; margin:auto;}
+    .moment{margin:70px 0; padding-left:30px; position:relative; opacity:0; transform:translateX(-40px); transition:all 0.6s ease;}
+    .moment::before{content:""; position:absolute; left:0; top:10px; width:2px; height:100%; background: linear-gradient(to bottom, rgba(111,36,61,0.35), transparent);}
+    .moment h3{font-size:1.25rem; color:var(--wine); margin-bottom:10px;}
+    .moment p{font-size:0.98rem; color:var(--text-soft);}
+    .moment.animate{opacity:1; transform:translateX(0);}
+
+    /* LETTER */
+    .letter{background:linear-gradient(180deg,var(--blush),#fff); text-align:center; padding:120px 10%;}
+    .letter p{font-family:'Dancing Script', cursive; font-size:1.75rem; max-width:800px; margin:auto; color:#6b3f50; opacity:0; transform:translateY(15px); transition: all 0.6s ease;}
+    .letter.animate p{opacity:1; transform:translateY(0);}
+
+    /* FOOTER */
+    footer{background:linear-gradient(180deg,#6f243d,#4f182b); color:#fff; text-align:center; padding:20px 10%;}
+    footer h2{font-size:2.2rem;color: black; text-shadow:0 2px 10px rgba(0,0,0,0.2);}
+    footer p{margin-top:20px; color: #fffffff1; font-size:1rem; opacity:0.95; animation:pulse 1.8s infinite alternate;}
+    @keyframes pulse{0%{opacity:0.95;}100%{opacity:1;}}
+
+    /* RESPONSIVE */
+    @media(max-width:430px){
+      section{padding:70px 6%;}
+      h1{font-size:2.4rem;}
+      h2{font-size:1.7rem; margin-bottom:25px;}
+      .traits{grid-template-columns:1fr; gap:25px;}
+      .trait{padding:25px;}
+      .moment{padding-left:18px;}
+      .moment h3{font-size:1.1rem;}
+      .moment p{font-size:0.9rem;}
+      .letter p{font-size:1.4rem; max-width:300px;}
+      footer{padding:70px 6%;}
+      footer h2{font-size:1.7rem;}
+      footer p{font-size:0.9rem;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>AD❤️</h1>
+    <p>
+      This past year has been unforgettable, and it’s all because of you. You’ve taken ordinary days and filled them with
+      moments I will carry with me forever. Your presence brings a calm, a joy, and a sense of belonging that I never knew I
+      needed but now cannot imagine living without. I am grateful for every second we’ve shared, and I look to the coming year
+      with excitement, ready for more memories, more closeness, and more of everything that makes us… us. Thank you for being
+      exactly who you are. I can’t wait to see what we create together 2026 and years ahead.
+      <span>— DON</span>
+    </p>
+  </section>
+
+  <!-- ABOUT & TRAITS -->
+  <section class="about">
+    <h2>Why This Year Was Special</h2>
+    <p>This year was special because we let our guards down and truly became “us.” We faced tough days and restless nights,
+      sometimes standing at the edge, yet we held on to each other and never let go. We laughed, we had some crazy adventures, and yes we
+      ate more fufu than I can count, creating memories as deep and bold as our shared experiences.</p>
+    <p>Every moment, the struggles and the joys, has woven a story I will carry in my heart forever. This year showed me
+      that with you, even the ordinary becomes unforgettable, and I can’t wait for all the extraordinary moments still
+      ahead of us.</p>
+
+    <div class="traits">
+      <div class="trait">You are my best friend, my love, my safe place, and my favorite person to talk to — my everything wrapped into one.</div>
+      <div class="trait">Your hugs, kisses, and the way we hold hands when we walk together are still my greatest comfort.</div>
+      <div class="trait">We grew closer this year than I ever imagined possible. You are incredible, and I appreciate you more than words can say.</div>
+      <div class="trait">You tolerate me with so much patience and love, even when I can be a bit too much.</div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section>
+    <div class="timeline">
+      <h2>Our 2025 Highlights</h2>
+      <div class="moment">
+        <h3>January</h3>
+        <p>Our first cinema and dinner date. Ordinary moments with you always feel extraordinary.</p>
+      </div>
+      <div class="moment">
+        <h3>February</h3>
+        <p>Valentine’s Day indoors, just the two of us, laughing the day away. Pure vibes, pure us.</p>
+      </div>
+      <div class="moment">
+        <h3>May</h3>
+        <p>The ice cream date I owed you, then the arcade. Fun and effortless happiness together.</p>
+      </div>
+      <div class="moment">
+        <h3>June</h3>
+        <p>A marathon night at the cinema, over nine hours of movies, laughs, and joy only shared with you.</p>
+      </div>
+      <div class="moment">
+        <h3>August</h3>
+        <p>Your birthday — celebrating you, indulging in your favorite foods, vibing to the music, and feeling so lucky to be with you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="letter">
+    <h2>A New Year Note</h2>
+    <p>
+      AD, thank you for making 2025 brighter than I imagined.  
+      For every laugh, hug, and quiet moment, I’m grateful.  
+
+      <br><br>I can’t wait to step into 2026 with you — more love, more adventures, more us.  
+
+      <br><br>Cheers to a year that feels just as special as you do.
+
+      <br><br><strong>I love you so much baby girl, now and forever.</strong>
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h2>Happy New Year My Love❤️</h2>
+    <p>Cheers to 2026! More laughter. More love. More memories together.</p>
+  </footer>
+
+  <script>
+    const traits = document.querySelectorAll('.trait');
+    const moments = document.querySelectorAll('.moment');
+    const letter = document.querySelector('.letter');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){ entry.target.classList.add('animate'); }
+      });
+    }, {threshold:0.3});
+
+    traits.forEach(trait => observer.observe(trait));
+    moments.forEach(moment => observer.observe(moment));
+    observer.observe(letter);
+  </script>
+
+</body>
+</html>
